@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Criar Portfólio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 30px;
+    }
+    .box {
+      max-width: 600px;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #1a73e8;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>Criar Portfólio</h1>
+
+  <form action="COLE_AQUI_O_LINK_DO_GOOGLE_FORMS" method="POST" target="_blank">
+    
+    <label>Nome ou nome artístico</label>
+    <input type="text" name="nome" required>
+
+    <label>Área de atuação</label>
+    <select name="area" required>
+      <option>Desenvolvedor</option>
+      <option>Designer</option>
+      <option>Artista 3D</option>
+      <option>Criador de Jogos</option>
+      <option>Empresa</option>
+      <option>Outro</option>
+    </select>
+
+    <label>Sobre você / projeto</label>
+    <textarea name="bio" rows="4" required></textarea>
+
+    <label>Link do portfólio</label>
+    <input type="url" name="link">
+
+    <button type="submit">Enviar Portfólio</button>
+
+  </form>
+</div>
+
+</body>
+</html>
